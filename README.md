@@ -76,8 +76,7 @@
 <tr><td align="center"><b>4</b></td><td><b>شغّل اللعبة</b>، ومن <b>Settings ← Game ← Text Language</b> اختر <b><code>English</code></b>.<br>التعريب يحلّ محل النصوص الإنجليزية، فتظهر كلها بالعربية.</td></tr>
 </table>
 
-> [!TIP]
-> لمعرفة مجلد اللعبة في Steam: انقر بالزر الأيمن على اللعبة ← **Manage** ← **Browse local files**.
+> 💡 **نصيحة:** لمعرفة مجلد اللعبة في Steam: انقر بالزر الأيمن على اللعبة ← **Manage** ← **Browse local files**.
 
 ## ♻️ إزالة التعريب
 
